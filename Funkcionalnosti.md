@@ -23,8 +23,7 @@ Paginacija rezultata pretrage: Podela rezultata pretrage na strane za lakše pre
 ## Baza podataka
 Baza je kreirana pristupom "code first": Ovaj pristup omogućava brzu i efikasnu izradu baze podataka direktno iz koda aplikacije.
 ## Logovanje
-Logovanje svih use case-ova: Detaljno praćenje svih operacija koje se izvršavaju u sistemu radi lakšeg praćenja i dijagnostike.
-Logovanje grešaka: Beleženje svih grešaka koje se javljaju, omogućavajući bržu identifikaciju i rešavanje problema.
+Logovanje svih use case-ova omogućava detaljno praćenje svih operacija koje se izvršavaju u sistemu radi lakšeg praćenja i dijagnostike, uz dodatnu mogućnost prikaza svih logova sa filtriranjem po različitim kriterijumima i paginacijom.Logovanje grešaka: Beleženje svih grešaka koje se javljaju, omogućavajući bržu identifikaciju i rešavanje problema.
 ## Globalni middleware
 Globalni middleware za hvatanje svih mogućih grešaka: Centralizovano upravljanje greškama koje poboljšava stabilnost sistema.
 ## Granulacija prava pristupa
