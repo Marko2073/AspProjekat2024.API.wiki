@@ -11,3 +11,5 @@ Korpa: Korisnici mogu dodavati laptopove u svoju korpu i kasnije ih poručivati.
 Korisnici: Svaki korisnik ima definisan skup funkcionalnosti koje može da izvršava. Ove funkcionalnosti su definisane u tabeli UserUseCases, koja omogućava precizno upravljanje pravima i dozvolama korisnika u sistemu.
 
 Baza podataka je dizajnirana tako da bude efikasna i laka za proširenje, omogućavajući buduće nadogradnje i dodavanje novih funkcionalnosti bez potrebe za značajnim promenama u postojećoj strukturi.
+
+Takođe, u API projektu u folderu database postoji skripta popunjene baze, koja olakšava inicijalizaciju baze sa podacima potrebnim za testiranje i razvoj.
