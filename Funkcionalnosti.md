@@ -39,3 +39,50 @@ Update use case-ova za korisnika: Mogućnost ažuriranja specifičnih operacija 
 Svi use case-ovi su podeljeni na komande i query: Jasna separacija odgovornosti unutar sistema, poboljšavajući čitljivost i održivost koda.
 ## Dodatne funkcionalnosti
 I mnoge druge dodatne funkcionalnosti koje čine sistem robusnim i fleksibilnim, spremnim za buduće nadogradnje i proširenja.
+
+##Svi Use Case-ovi 
+
+1. Search Brands
+2. Create Brand
+3. Create Model
+4. Search Models
+5. Register User
+6. Modify User Access
+7. Adding new specification
+8. Model Create
+9. Add specification to Model
+10. Upload picture
+11. Add Price
+12. Create User Cart
+13. Add Product To Cart
+14. Confirm purchase
+15. Get Products
+16. Update Brand
+17. Update Model
+18. Get Model Versions
+19. Update Model Version
+20. Get Model Version Specification
+21. Update Model Version Specifications
+22. Get Pictures
+23. Update Picture
+24. Get Prices
+25. Update Price
+26. Get Specifications
+27. Update Specification
+28. Delete Brand
+29. Delete Model
+30. Delete Model Version
+31. Delete Model Version Specification
+32. Delete Picture
+33. Delete Price
+34. Delete Specification
+35. Delete User
+36. All Orders
+37. Get One Brand
+38. Get One Model
+39. Get one Model Version
+40. Delete Item From Cart
+41. Insert Product
+42. Get Users
+43. Get One User
+44. Get One Specification
