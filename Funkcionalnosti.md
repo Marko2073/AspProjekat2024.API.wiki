@@ -86,3 +86,4 @@ I mnoge druge dodatne funkcionalnosti koje čine sistem robusnim i fleksibilnim,
 42. Get Users
 43. Get One User
 44. Get One Specification
+45. Get Logs
