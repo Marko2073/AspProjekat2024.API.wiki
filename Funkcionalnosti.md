@@ -2,6 +2,7 @@
 Projekat je izrađen u skladu sa svim principima dobre prakse u softverskom inženjeringu, što osigurava visoku kvalitetu, održivost i skalabilnost sistema. Sledeće funkcionalnosti su implementirane:
 
 ## Autentifikacija i autorizacija
+Kredencijali za logovanje su (Email:markomarkovicx2073@gmail.com, Password:Password123).
 Login (prijava) korisnika: Omogućava korisnicima sigurno prijavljivanje na sistem.
 Registracija korisnika: Proces registracije novih korisnika sa potvrdom putem emaila.
 Autorizacija pomoću JWT tokena: Osigurava bezbedan pristup zaštićenim delovima aplikacije korišćenjem JSON Web Tokena.
