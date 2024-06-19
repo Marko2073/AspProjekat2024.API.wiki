@@ -40,7 +40,7 @@ Svi use case-ovi su podeljeni na komande i query: Jasna separacija odgovornosti 
 ## Dodatne funkcionalnosti
 I mnoge druge dodatne funkcionalnosti koje čine sistem robusnim i fleksibilnim, spremnim za buduće nadogradnje i proširenja.
 
-##Svi Use Case-ovi 
+## Svi Use Case-ovi 
 
 1. Search Brands
 2. Create Brand
